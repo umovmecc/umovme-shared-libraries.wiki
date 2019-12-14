@@ -1,16 +1,16 @@
 ## **Funções**
 
-- [Amazon Web Services](#markdown-header-amazon-web-services)
-    - [Auto Scaling](#markdown-header-auto-scaling)
-        - [renewAutoScalingGroup](#markdown-header-renew-auto-scaling-group)
-        - [startAndRenewAutoScalingGroup](#markdown-header-start-and-renew-auto-scaling-group)
-        - [setAutoScalingGroupSize](#markdown-header-set-auto-scaling-group-size)
-        - [setAutoScalingGroupSizeAndWait](#markdown-header-set-auto-scaling-group-size-and-wait)
-    - [EC2](#markdown-header-ec2)
-        - [startInstance](#markdown-header-start-instance)
-        - [stopInstance](#markdown-header-stop-instance)
-        - [restartInstance](#markdown-header-restart-instance)
-        - [terminateInstance](#markdown-header-terminate-instance)
+- [Amazon Web Services](#amazon-web-services)
+    - [Auto Scaling](#auto-scaling)
+        - [renewAutoScalingGroup](#renew-auto-scaling-group)
+        - [startAndRenewAutoScalingGroup](#start-and-renew-auto-scaling-group)
+        - [setAutoScalingGroupSize](#set-auto-scaling-group-size)
+        - [setAutoScalingGroupSizeAndWait](#set-auto-scaling-group-size-and-wait)
+    - [EC2](#ec2)
+        - [startInstance](#start-instance)
+        - [stopInstance](#stop-instance)
+        - [restartInstance](#restart-instance)
+        - [terminateInstance](#terminate-instance)
 
 ## **Amazon Web Services**
 
